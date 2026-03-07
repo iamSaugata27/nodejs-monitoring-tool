@@ -38,7 +38,7 @@ app.use(responseTime((req, res, time) => {
 
 app.get('/', (req: Request, res: Response) => {
     logger.info('Req came to home router');
-    return res.json({ message: 'Hello from express server!' })
+    return res.json({ message: 'Welcome into express server!' })
 });
 
 app.get('/metrics', async (req: Request, res: Response) => {
